@@ -5,7 +5,7 @@ const cors = require("cors");
 const dotenv = require("dotenv");
 const connectDB = require("./config/db");
 const userRoutes = require("./routes/userRoutes");
-
+const sensorRoutes = require("./routes/sensorRoutes");
 //读取.env
 dotenv.config();
 
@@ -27,6 +27,7 @@ app.get("/",(req,res) => {
 
 //挂载相关路由
 app.use("/api/user", userRoutes);
+app.use("/api/sensor", sensorRoutes);
 
 // Start the server
 app.listen(PORT, () =>{
