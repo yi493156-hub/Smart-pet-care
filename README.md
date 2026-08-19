@@ -41,7 +41,7 @@ cd Smart-pet-care-API
 
 npm install
 
-PORT=5000
+PORT=5050
 MONGO_URI=mongodb+srv://<username>:<password>@<cluster>/<dbname>?retryWrites=true&w=majority
 JWT_SECRET=your_secret_key_here
 CORS_ORIGIN=http://localhost:5173
