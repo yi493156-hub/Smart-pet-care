@@ -1,4 +1,4 @@
-# 🐾 Smart Pet Care - API
+# 🐾 Smart Pet Care
 
 A Node.js + Express + MongoDB backend for the **Smart Pet Care System**, enabling secure data exchange between IoT devices and the front-end dashboard.  
 This service handles user authentication, sensor data storage, and RESTful API endpoints for real-time monitoring.
